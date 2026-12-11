@@ -2,6 +2,8 @@
 
 A mobile first year in review app for small businesses and independent creators. Upload a sales activity CSV and get a story made from the year’s numbers, with nine illustrated cards and a share link. The final card is a personal celebration of how far the creator has come.
 
+Why it's different: Most "AI report" tools make the model do the math, and it gets numbers wrong. In Yearbook, all statistics are computed in code, and the AI only tells the story. Every figure you see is accurate, and the writing still feels human.
+
 Detailed feature behavior, data handling, CSV mapping, APIs, and test checklists are documented in [`docs/FEATURES.md`](docs/FEATURES.md).
 
 ## Features
