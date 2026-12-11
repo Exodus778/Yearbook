@@ -1,5 +1,7 @@
 [build]
-  command = "npm run build"
+  # Install dependencies from the lockfile if they are not already present
+  # (node_modules is not committed), then build.
+  command = "([ -x node_modules/.bin/tsc ] && [ -e node_modules/.bin/vite ] || npm ci --include=dev --no-audit --no-fund) && npm run build"
   publish = "dist"
 
 [functions]
