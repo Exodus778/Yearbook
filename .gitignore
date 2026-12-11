@@ -1,2 +1,8 @@
+# Dependencies (installed by npm during the build)
+node_modules
+
+# Build output
+dist
+
 # Local Netlify folder
 .netlify
